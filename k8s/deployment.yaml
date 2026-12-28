@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: materialized-files-public
+  labels:
+    app: materialized-files-public
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: materialized-files-public
+  template:
+    metadata:
+      labels:
+        app: materialized-files-public
+    spec:
+      containers:
+        - name: app
+          image: nginx:1.27
+          ports:
+            - containerPort: 80
