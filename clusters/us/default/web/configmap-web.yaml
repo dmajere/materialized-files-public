@@ -4,4 +4,4 @@ metadata:
   name: web
   namespace: default
 data:
-  log_level: info
+  log_level: debug
